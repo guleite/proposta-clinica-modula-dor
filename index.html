@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Modula Dor | Dor de cabeça e dor crônica em Brasília</title>
+<meta name="description" content="Clínica Modula Dor: especialistas em dor de cabeça, enxaqueca, lombalgia, fibromialgia e dor crônica. Tratamento interdisciplinar em Águas Claras, Asa Norte e Sudoeste.">
+<meta name="theme-color" content="#16183F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316183F'/%3E%3Cpath d='M4 16h5l2-7 3 14 3-10 2 5 2-2h7' fill='none' stroke='%237FE6CF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ HEADER ============ -->
+<header class="top" id="top">
+  <a href="#top" class="brand" aria-label="Clínica Modula Dor, início">
+    <svg class="brand__mark" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h8l3-8 5 16 4-12 3 6 3-2h18" /></svg>
+    <span class="brand__name">modula<b>dor</b></span>
+  </a>
+  <nav class="top__nav" aria-label="Seções">
+    <a href="#dores">O que tratamos</a>
+    <a href="#momento">Tratamentos</a>
+    <a href="#protocolo">Modulação neural</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#unidades">Unidades</a>
+  </nav>
+  <button class="btn btn--signal top__cta" data-open-form>Agendar consulta</button>
+  <button class="top__burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO / MODULADOR ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__photo" aria-hidden="true">
+    <img class="hero__img hero__img--pain" src="https://images.unsplash.com/photo-1515894203077-9cd36032142f?w=1600&q=80&auto=format&fit=crop" alt="">
+    <img class="hero__img hero__img--calm" src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=1600&q=80&auto=format&fit=crop" alt="">
+  </div>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <p class="hero__since">Especialistas em dor de cabeça e dor crônica desde 2017</p>
+    <h1 id="hero-title" class="hero__title">
+      <span class="hero__line">A dor é um sinal.</span>
+      <span class="hero__line">Nós ajudamos você a abaixar o volume.</span>
+    </h1>
+    <p class="hero__lead">Enxaqueca, lombalgia, fibromialgia e dores que não passam têm tratamento. Médicos e fisioterapeutas trabalham juntos, em consultas sem pressa, para devolver leveza à sua rotina.</p>
+    <div class="hero__actions">
+      <button class="btn btn--signal btn--lg" data-open-form>Agendar pelo WhatsApp</button>
+      <a class="btn btn--ghost btn--lg" href="#momento">Ver tratamentos</a>
+    </div>
+  </div>
+
+  <div class="modulator" role="group" aria-labelledby="mod-label">
+    <canvas class="modulator__wave" id="heroWave" aria-hidden="true"></canvas>
+    <div class="modulator__panel">
+      <p id="mod-label" class="modulator__label">Arraste para modular a dor</p>
+      <div class="modulator__row">
+        <span class="modulator__value"><b id="modValue">8</b><small>/10</small></span>
+        <input id="modRange" class="range" type="range" min="0" max="10" step="0.1" value="8" aria-label="Intensidade da dor, de 0 a 10">
+      </div>
+      <p class="modulator__caption" id="modCaption" aria-live="polite">Sinal intenso: a dor ocupa o dia inteiro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NA MÍDIA ============ -->
+<section class="press" aria-label="A clínica na imprensa">
+  <p class="press__intro">Nossa equipe já foi ouvida por</p>
+  <div class="press__track">
+    <ul class="press__list">
+      <li>Rede Globo<small>Bom Dia DF</small></li><li>Rede Globo<small>DFTV</small></li><li>SBT<small>Viva Mais Viva Bem</small></li><li>Band TV<small>SOS Saúde</small></li><li>TV Record</li><li>TV Câmara</li><li>Câmara Legislativa do DF</li>
+    </ul>
+    <ul class="press__list" aria-hidden="true">
+      <li>Rede Globo<small>Bom Dia DF</small></li><li>Rede Globo<small>DFTV</small></li><li>SBT<small>Viva Mais Viva Bem</small></li><li>Band TV<small>SOS Saúde</small></li><li>TV Record</li><li>TV Câmara</li><li>Câmara Legislativa do DF</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ O QUE TRATAMOS ============ -->
+<section class="pains" id="dores" aria-labelledby="pains-title">
+  <div class="pains__head">
+    <h2 id="pains-title" class="h2">Onde a dor aparece para você?</h2>
+    <p class="lede">Cada tipo de dor conversa com o sistema nervoso de um jeito. Escolha a sua e veja como olhamos para ela.</p>
+  </div>
+
+  <div class="pains__grid">
+    <div class="pains__visual" aria-hidden="true">
+      <figure class="pains__frame">
+        <img data-pain-img="enxaqueca" class="is-on" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&q=80&auto=format&fit=crop" alt="">
+        <img data-pain-img="cefaleia" src="https://images.unsplash.com/photo-1515894203077-9cd36032142f?w=1200&q=80&auto=format&fit=crop&sat=-100" alt="">
+        <img data-pain-img="lombalgia" src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=1200&q=80&auto=format&fit=crop" alt="">
+        <img data-pain-img="fibromialgia" src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200&q=80&auto=format&fit=crop" alt="">
+        <img data-pain-img="cronica" src="https://images.unsplash.com/photo-1631217872822-1c2546d6b864?w=1200&q=80&auto=format&fit=crop" alt="">
+        <img data-pain-img="aguda" src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=1200&q=80&auto=format&fit=crop" alt="">
+        <figcaption class="pains__meter"><span id="painMeterLabel">Enxaqueca</span><svg viewBox="0 0 200 40" preserveAspectRatio="none"><path id="painMeterPath" d="M0 20 L200 20"/></svg></figcaption>
+      </figure>
+    </div>
+
+    <ul class="pains__list" role="tablist" aria-label="Tipos de dor">
+      <li><button role="tab" aria-selected="true" data-pain="enxaqueca" data-shape="migraine">
+        <span class="pains__name">Enxaqueca</span>
+        <span class="pains__text">Crises que pulsam, pioram com luz e barulho e roubam dias inteiros. Tratamos a crise e, principalmente, a frequência delas.</span>
+      </button></li>
+      <li><button role="tab" aria-selected="false" data-pain="cefaleia" data-shape="tension">
+        <span class="pains__name">Dor de cabeça frequente</span>
+        <span class="pains__text">Cefaleia tensional, dor na nuca, dor que vem quase todo dia. Investigamos a origem com um neurologista referência em cefaleia.</span>
+      </button></li>
+      <li><button role="tab" aria-selected="false" data-pain="lombalgia" data-shape="back">
+        <span class="pains__name">Lombalgia e dor na coluna</span>
+        <span class="pains__text">Dor lombar, cervical e nas costas que limita o trabalho, o sono e o movimento. Combinamos avaliação médica e terapia manual.</span>
+      </button></li>
+      <li><button role="tab" aria-selected="false" data-pain="fibromialgia" data-shape="diffuse">
+        <span class="pains__name">Fibromialgia</span>
+        <span class="pains__text">Dor espalhada pelo corpo, cansaço e sono que não descansa. Um cuidado contínuo, com escuta e plano individual.</span>
+      </button></li>
+      <li><button role="tab" aria-selected="false" data-pain="cronica" data-shape="chronic">
+        <span class="pains__name">Dor crônica</span>
+        <span class="pains__text">Quando a dor passa de três meses, o sistema nervoso aprende a senti-la. O tratamento ensina o caminho de volta.</span>
+      </button></li>
+      <li><button role="tab" aria-selected="false" data-pain="aguda" data-shape="acute">
+        <span class="pains__name">Crise de dor aguda</span>
+        <span class="pains__text">Uma crise forte agora? O pronto atendimento da clínica recebe crises de dor de cabeça e quadros de dor aguda.</span>
+      </button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EM QUE MOMENTO VOCÊ ESTÁ ============ -->
+<section class="moment" id="momento" aria-labelledby="moment-title">
+  <div class="moment__head">
+    <h2 id="moment-title" class="h2">Em que momento da dor você está?</h2>
+    <p class="lede">O tratamento muda conforme a fase. Escolha a sua.</p>
+  </div>
+
+  <div class="switch" role="tablist" aria-label="Momento da dor">
+    <span class="switch__glider" aria-hidden="true"></span>
+    <button role="tab" id="tab-crise" aria-controls="panel-crise" aria-selected="true">Estou em crise agora</button>
+    <button role="tab" id="tab-convivo" aria-controls="panel-convivo" aria-selected="false" tabindex="-1">Convivo com a dor</button>
+    <button role="tab" id="tab-prevenir" aria-controls="panel-prevenir" aria-selected="false" tabindex="-1">Quero prevenir crises</button>
+  </div>
+
+  <div class="moment__panels">
+    <article class="mpanel is-on" role="tabpanel" id="panel-crise" aria-labelledby="tab-crise">
+      <figure class="mpanel__img"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&q=80&auto=format&fit=crop" alt="Médica conversando com paciente no consultório" loading="lazy"></figure>
+      <div class="mpanel__body">
+        <h3 class="h3">Alívio rápido, com quem entende de dor</h3>
+        <ul class="tlist">
+          <li><b>Pronto atendimento para crises</b><span>Atendimento ágil e especializado para crises de dor de cabeça e quadros de dor aguda.</span></li>
+          <li><b>Aplicações para alívio imediato da dor de cabeça</b><span>Procedimentos feitos no consultório para interromper a crise e devolver o seu dia.</span></li>
+          <li><b>Aplicações para alívio imediato da dor crônica</b><span>Para quando a dor de sempre aperta e precisa de uma resposta rápida.</span></li>
+        </ul>
+        <button class="btn btn--ink" data-open-form data-preset="crise">Falar com a equipe agora</button>
+      </div>
+    </article>
+
+    <article class="mpanel" role="tabpanel" id="panel-convivo" aria-labelledby="tab-convivo" hidden>
+      <figure class="mpanel__img"><img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=1200&q=80&auto=format&fit=crop" alt="Fisioterapeuta aplicando terapia manual no ombro de paciente" loading="lazy"></figure>
+      <div class="mpanel__body">
+        <h3 class="h3">Um plano para a dor que já virou rotina</h3>
+        <ul class="tlist">
+          <li><b>Consulta médica sem pressa</b><span>Avaliação completa, com tempo para ouvir sua história e revisar exames e tratamentos anteriores.</span></li>
+          <li><b>Protocolo de Modulação Neural</b><span>Cinco técnicas de fisioterapia combinadas para reeducar o sistema nervoso a sentir menos dor.</span></li>
+          <li><b>Equipe interdisciplinar</b><span>Médicos e fisioterapeutas discutem o seu caso em reuniões clínicas semanais.</span></li>
+        </ul>
+        <button class="btn btn--ink" data-open-form data-preset="convivo">Quero montar meu plano</button>
+      </div>
+    </article>
+
+    <article class="mpanel" role="tabpanel" id="panel-prevenir" aria-labelledby="tab-prevenir" hidden>
+      <figure class="mpanel__img"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200&q=80&auto=format&fit=crop" alt="Modelo anatômico de cérebro" loading="lazy"></figure>
+      <div class="mpanel__body">
+        <h3 class="h3">Menos crises por mês, mais dias livres</h3>
+        <ul class="tlist">
+          <li><b>Toxina botulínica para enxaqueca</b><span>Aplicações periódicas indicadas para enxaqueca crônica, com o objetivo de reduzir a frequência e a força das crises.</span></li>
+          <li><b>Anticorpos para tratamento da enxaqueca</b><span>Medicamentos de nova geração que atuam em uma das vias que disparam a enxaqueca.</span></li>
+          <li><b>Modulação neural de manutenção</b><span>Sessões de acompanhamento para manter o sistema nervoso estável depois da melhora.</span></li>
+        </ul>
+        <button class="btn btn--ink" data-open-form data-preset="prevenir">Quero prevenir minhas crises</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ MESA DE MODULAÇÃO ============ -->
+<section class="mixer" id="protocolo" aria-labelledby="mixer-title">
+  <div class="mixer__head">
+    <h2 id="mixer-title" class="h2 h2--light">Protocolo de Modulação Neural</h2>
+    <p class="lede lede--light">Cinco técnicas de fisioterapia, ajustadas como uma mesa de som: cada paciente recebe a combinação que o seu sistema nervoso precisa. Sessões de 1 hora, com horário exclusivo.</p>
+  </div>
+
+  <div class="console">
+    <div class="console__channels" role="tablist" aria-label="Técnicas do protocolo">
+      <button class="ch is-on" role="tab" aria-selected="true" data-ch="0" style="--lvl:.78">
+        <span class="ch__track"><span class="ch__fill"></span><span class="ch__knob"></span></span>
+        <span class="ch__name">Terapia manual</span>
+      </button>
+      <button class="ch" role="tab" aria-selected="false" data-ch="1" style="--lvl:.92">
+        <span class="ch__track"><span class="ch__fill"></span><span class="ch__knob"></span></span>
+        <span class="ch__name">Neuromodulação</span>
+      </button>
+      <button class="ch" role="tab" aria-selected="false" data-ch="2" style="--lvl:.6">
+        <span class="ch__track"><span class="ch__fill"></span><span class="ch__knob"></span></span>
+        <span class="ch__name">Biofeedback</span>
+      </button>
+      <button class="ch" role="tab" aria-selected="false" data-ch="3" style="--lvl:.7">
+        <span class="ch__track"><span class="ch__fill"></span><span class="ch__knob"></span></span>
+        <span class="ch__name">Laserterapia</span>
+      </button>
+      <button class="ch" role="tab" aria-selected="false" data-ch="4" style="--lvl:.5">
+        <span class="ch__track"><span class="ch__fill"></span><span class="ch__knob"></span></span>
+        <span class="ch__name">Ortotripsia</span>
+      </button>
+    </div>
+
+    <div class="console__screen" aria-live="polite">
+      <canvas id="chWave" class="console__wave" aria-hidden="true"></canvas>
+      <h3 class="console__title" id="chTitle">Terapia manual</h3>
+      <p class="console__text" id="chText">Técnicas feitas com as mãos para liberar tensões musculares, melhorar a mobilidade e diminuir a sensibilidade de regiões que doem há muito tempo.</p>
+      <p class="console__tag" id="chTag">Indicada para coluna, pescoço, ombros e dor de cabeça tensional</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLOW MEDICINE ============ -->
+<section class="slow" aria-labelledby="slow-title">
+  <div class="slow__dial">
+    <svg viewBox="0 0 320 320" class="dial" aria-hidden="true">
+      <g class="dial__ticks"></g>
+      <circle class="dial__track" cx="160" cy="160" r="128"/>
+      <circle class="dial__sweep" cx="160" cy="160" r="128" pathLength="100"/>
+    </svg>
+    <div class="dial__center">
+      <b><span id="dialNum">0</span> min</b>
+      <span>só seus</span>
+    </div>
+  </div>
+
+  <div class="slow__body">
+    <h2 id="slow-title" class="h2">Slow medicine: o tempo também trata</h2>
+    <p class="lede">Dor crônica não se resolve em consulta de corredor. Aqui, cada atendimento tem uma hora reservada para você, com começo pontual e sem pressa para terminar.</p>
+    <dl class="facts">
+      <div><dt>Pontualidade</dt><dd>Seu horário é exclusivo. Valorizamos o tempo de quem já perde tanto com a dor.</dd></div>
+      <div><dt>Cuidado individual</dt><dd>Nada de protocolo de prateleira: o plano é desenhado para a sua dor e a sua rotina.</dd></div>
+      <div><dt>Reuniões clínicas semanais</dt><dd>Médicos e fisioterapeutas discutem os casos juntos, toda semana.</dd></div>
+      <div><dt>Relatório médico</dt><dd>Você sai com orientações claras sobre o que foi feito e o que vem a seguir.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ EQUIPE ============ -->
+<section class="team" id="equipe" aria-labelledby="team-title">
+  <div class="team__lead">
+    <figure class="team__photo">
+      <img src="https://clinicamodulador.com.br/wp-content/uploads/2025/05/marcio.png" alt="Dr. Márcio Siega, neurologista e fundador da Clínica Modula Dor" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=900&q=80&auto=format&fit=crop'">
+    </figure>
+    <div class="team__bio">
+      <h2 id="team-title" class="h2">Quem cuida da sua dor</h2>
+      <p class="team__name">Dr. Márcio Siega</p>
+      <p class="team__role">Neurologista, referência em cefaleia e sócio-fundador</p>
+      <ul class="creds">
+        <li>Autor do capítulo sobre bloqueios anestésicos de nervos cranianos do livro <i>Cefaleia</i>, da Sociedade Brasileira de Cefaleia</li>
+        <li>Presidente do 1º ao 6º Simpósio Brasiliense de Cefaleia</li>
+        <li>Palestrante em congressos da SBED, CBDor e Sociedade Brasileira de Cefaleia</li>
+      </ul>
+      <p class="team__partner">Ao lado de <b>Andrezza Siega</b>, enfermeira e gestora, à frente da clínica desde 2017.</p>
+    </div>
+  </div>
+
+  <div class="roster" aria-label="Corpo clínico">
+    <p class="roster__intro">Uma equipe de mais de 20 médicos, fisiatras e fisioterapeutas nas três unidades</p>
+    <div class="roster__row">
+      <ul class="roster__names">
+        <li><b>Dra. Lia Mara</b> médica</li><li><b>Dr. Gunther Almeida</b> médico</li><li><b>Dr. Rafael Schalcher</b> médico</li><li><b>Dr. Pedro Rafael</b> fisiatra</li><li><b>Dra. Evelyn Lopes</b> médica</li><li><b>Dr. Eduardo Faria</b> médico</li><li><b>Dr. Rafael Silva</b> médico</li><li><b>Dr. David Rarefe</b> médico</li>
+      </ul>
+      <ul class="roster__names" aria-hidden="true">
+        <li><b>Dra. Lia Mara</b> médica</li><li><b>Dr. Gunther Almeida</b> médico</li><li><b>Dr. Rafael Schalcher</b> médico</li><li><b>Dr. Pedro Rafael</b> fisiatra</li><li><b>Dra. Evelyn Lopes</b> médica</li><li><b>Dr. Eduardo Faria</b> médico</li><li><b>Dr. Rafael Silva</b> médico</li><li><b>Dr. David Rarefe</b> médico</li>
+      </ul>
+    </div>
+    <div class="roster__row roster__row--rev">
+      <ul class="roster__names">
+        <li><b>Dr. Lucas Araújo</b> fisioterapeuta</li><li><b>Dr. Bruno Henrique</b> fisioterapeuta</li><li><b>Dr. Alan Moreira</b> fisioterapeuta</li><li><b>Dra. Maíra Alcanfôr</b> fisioterapeuta</li><li><b>Dr. Maycon Morais</b> fisioterapeuta</li><li><b>Dra. Brenda Lira</b> fisioterapeuta</li><li><b>Dra. Hagda Novais</b> fisioterapeuta</li><li><b>Dr. Pedro Alan</b> fisioterapeuta</li>
+      </ul>
+      <ul class="roster__names" aria-hidden="true">
+        <li><b>Dr. Lucas Araújo</b> fisioterapeuta</li><li><b>Dr. Bruno Henrique</b> fisioterapeuta</li><li><b>Dr. Alan Moreira</b> fisioterapeuta</li><li><b>Dra. Maíra Alcanfôr</b> fisioterapeuta</li><li><b>Dr. Maycon Morais</b> fisioterapeuta</li><li><b>Dra. Brenda Lira</b> fisioterapeuta</li><li><b>Dra. Hagda Novais</b> fisioterapeuta</li><li><b>Dr. Pedro Alan</b> fisioterapeuta</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UNIDADES ============ -->
+<section class="units" id="unidades" aria-labelledby="units-title">
+  <div class="units__head">
+    <h2 id="units-title" class="h2 h2--light">Três endereços no DF</h2>
+    <p class="lede lede--light">Escolha a unidade mais perto da sua rotina. Toque nos pontos do mapa.</p>
+  </div>
+
+  <div class="units__grid">
+    <div class="map">
+      <svg viewBox="0 0 640 460" class="map__svg" role="img" aria-label="Mapa estilizado de Brasília com as três unidades">
+        <path class="map__lake" d="M420 40 C470 70 520 70 540 120 C560 170 520 190 540 240 C560 290 600 300 590 350 C580 400 520 420 480 400 C450 385 470 350 450 320 C430 290 470 260 455 230 C440 200 470 170 450 140 C430 110 400 90 420 40Z"/>
+        <path class="map__road" d="M392 30 C330 120 322 300 392 430"/>
+        <path class="map__road" d="M140 262 L520 218"/>
+        <path class="map__road map__road--thin" d="M140 262 C110 300 80 330 40 360"/>
+        <text class="map__txt" x="470" y="300">Lago Paranoá</text>
+        <text class="map__txt" x="300" y="200">Eixo Monumental</text>
+
+        <g class="pin is-on" data-unit="0" tabindex="0" role="button" aria-label="Unidade Asa Norte" transform="translate(352 108)">
+          <circle class="pin__pulse" r="22"/><circle class="pin__dot" r="9"/><text class="pin__label" x="18" y="-14">Asa Norte</text>
+        </g>
+        <g class="pin" data-unit="1" tabindex="0" role="button" aria-label="Unidade Sudoeste" transform="translate(232 292)">
+          <circle class="pin__pulse" r="22"/><circle class="pin__dot" r="9"/><text class="pin__label" x="18" y="24">Sudoeste</text>
+        </g>
+        <g class="pin" data-unit="2" tabindex="0" role="button" aria-label="Unidade Águas Claras" transform="translate(70 380)">
+          <circle class="pin__pulse" r="22"/><circle class="pin__dot" r="9"/><text class="pin__label" x="18" y="-14">Águas Claras</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="ucard" aria-live="polite">
+      <h3 class="ucard__name" id="uName">Asa Norte</h3>
+      <p class="ucard__addr" id="uAddr">Setor Médico Hospitalar Norte, Edifício das Clínicas, Quadra 2, salas 1001 e 1002</p>
+      <p class="ucard__phone">Telefone <a id="uTel" href="tel:+556136863384">(61) 3686-3384</a></p>
+      <div class="ucard__actions">
+        <a class="btn btn--signal" id="uMap" href="https://www.google.com/maps/search/?api=1&query=Edif%C3%ADcio%20das%20Cl%C3%ADnicas%20SMHN%20Quadra%202%20Bras%C3%ADlia" target="_blank" rel="noopener">Abrir no mapa</a>
+        <button class="btn btn--ghost" data-open-form id="uBook" data-unit-preset="Asa Norte">Agendar nesta unidade</button>
+      </div>
+      <div class="ucard__tabs" role="tablist" aria-label="Unidades">
+        <button role="tab" aria-selected="true" data-unit="0">Asa Norte</button>
+        <button role="tab" aria-selected="false" data-unit="1">Sudoeste</button>
+        <button role="tab" aria-selected="false" data-unit="2">Águas Claras</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="h2">Antes da primeira consulta</h2>
+  <div class="faq__list">
+    <details>
+      <summary>Preciso de encaminhamento médico?</summary>
+      <p>Não. Você pode agendar direto com a clínica. Se tiver exames ou receitas de tratamentos anteriores, traga no dia: eles ajudam a montar o seu plano.</p>
+    </details>
+    <details>
+      <summary>Quanto tempo dura a consulta?</summary>
+      <p>Reservamos cerca de uma hora para cada atendimento, para ouvir sua história com calma e explicar cada passo do tratamento.</p>
+    </details>
+    <details>
+      <summary>Estou em crise agora. Posso ser atendido hoje?</summary>
+      <p>A clínica tem pronto atendimento para crises de dor de cabeça e dor aguda. Chame no WhatsApp e informe que está em crise para a equipe verificar o primeiro horário.</p>
+    </details>
+    <details>
+      <summary>Existe algo para preencher antes?</summary>
+      <p>Sim. A clínica tem uma ficha pré-consulta que adianta informações sobre a sua dor. A equipe envia o link quando confirmar o seu horário.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final" aria-labelledby="final-title">
+  <canvas id="finalWave" class="final__wave" aria-hidden="true"></canvas>
+  <h2 id="final-title" class="final__title">Uma vida mais leve e sem dores é possível.</h2>
+  <p class="final__text">Conte para a gente onde dói. Em menos de um minuto, a equipe recebe o seu resumo pelo WhatsApp.</p>
+  <button class="btn btn--signal btn--lg" data-open-form>Começar agora</button>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__grid">
+    <div class="foot__brand">
+      <a href="#top" class="brand brand--light" aria-label="Voltar ao início">
+        <svg class="brand__mark" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h8l3-8 5 16 4-12 3 6 3-2h18" /></svg>
+        <span class="brand__name">modula<b>dor</b></span>
+      </a>
+      <p>Especialistas em dor de cabeça e dor crônica. Tratamento interdisciplinar, humanizado e com foco no paciente.</p>
+    </div>
+    <div>
+      <p class="foot__h">Unidades</p>
+      <ul>
+        <li>Asa Norte<span>(61) 3686-3384</span></li>
+        <li>Sudoeste<span>(61) 3080-1747</span></li>
+        <li>Águas Claras<span>(61) 3686-3456</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot__h">Contato</p>
+      <ul>
+        <li><a href="https://api.whatsapp.com/send?phone=556136863456" target="_blank" rel="noopener">WhatsApp (61) 3686-3456</a></li>
+        <li><a href="https://www.instagram.com/clinica_modula_dor/" target="_blank" rel="noopener">Instagram @clinica_modula_dor</a></li>
+        <li><a href="https://www.youtube.com/channel/UCFuRiA25PY8XHd_VEMlDpMQ" target="_blank" rel="noopener">Canal no YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot__legal">© 2026 Clínica Modula Dor. Proposta de site desenvolvida pela Concept Agência. As informações deste site não substituem uma consulta médica.</p>
+</footer>
+
+<!-- ============ BOTÃO FLUTUANTE ============ -->
+<button class="wa-float" data-open-form aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>
+  <span>Agendar</span>
+</button>
+
+<!-- ============ FORMULÁRIO: ESCALA DE MODULAÇÃO ============ -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet__backdrop" data-close-form></div>
+  <div class="sheet__box">
+    <header class="sheet__head">
+      <canvas id="formWave" class="sheet__wave" aria-hidden="true"></canvas>
+      <div class="sheet__meta">
+        <p class="sheet__step" id="sheetStep">Etapa 1 de 5</p>
+        <p class="sheet__hint" id="sheetHint">A cada resposta, o sinal fica mais calmo.</p>
+      </div>
+      <button class="sheet__close" data-close-form aria-label="Fechar formulário">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+
+    <form class="steps" id="leadForm" novalidate>
+      <!-- 1 -->
+      <fieldset class="step is-on" data-step="1">
+        <legend class="step__q" id="sheetTitle">Onde dói?</legend>
+        <p class="step__sub">Escolha a dor que mais incomoda hoje.</p>
+        <div class="zones">
+          <label class="zone"><input type="radio" name="dor" value="Cabeça / enxaqueca"><span class="zone__ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="20" r="11"/><path d="M17 33v6M31 33v6"/><path class="zone__hit" d="M14 14l5 3-4 3 5 2"/></svg></span><span class="zone__t">Cabeça ou enxaqueca</span></label>
+          <label class="zone"><input type="radio" name="dor" value="Pescoço e ombros"><span class="zone__ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="11" r="6"/><path d="M24 17v8M10 26c4-2 9-3 14-3s10 1 14 3"/><path class="zone__hit" d="M18 20l-3 3M30 20l3 3"/></svg></span><span class="zone__t">Pescoço e ombros</span></label>
+          <label class="zone"><input type="radio" name="dor" value="Coluna / lombar"><span class="zone__ico"><svg viewBox="0 0 48 48"><path d="M24 6v36"/><path d="M19 12h10M19 18h10M19 24h10M19 30h10M19 36h10"/><path class="zone__hit" d="M14 28l-4 2 4 2M34 28l4 2-4 2"/></svg></span><span class="zone__t">Coluna ou lombar</span></label>
+          <label class="zone"><input type="radio" name="dor" value="Corpo todo / fibromialgia"><span class="zone__ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="9" r="5"/><path d="M24 14v16M14 20l10-3 10 3M24 30l-7 12M24 30l7 12"/><path class="zone__hit" d="M8 12l3 2M40 12l-3 2M8 36l3-2M40 36l-3-2"/></svg></span><span class="zone__t">Corpo todo ou fibromialgia</span></label>
+          <label class="zone"><input type="radio" name="dor" value="Articulações"><span class="zone__ico"><svg viewBox="0 0 48 48"><path d="M10 10l12 14-4 16M38 10 26 24l4 16"/><circle class="zone__hit" cx="24" cy="24" r="4"/></svg></span><span class="zone__t">Joelho, quadril ou outra articulação</span></label>
+          <label class="zone"><input type="radio" name="dor" value="Outra dor"><span class="zone__ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M19 20a5 5 0 1 1 7 4.6c-1.4.6-2 1.4-2 2.9V29"/><circle class="zone__hit" cx="24" cy="34" r="1.4"/></svg></span><span class="zone__t">Outra dor</span></label>
+        </div>
+      </fieldset>
+
+      <!-- 2 -->
+      <fieldset class="step" data-step="2">
+        <legend class="step__q">Quanto dói, de 0 a 10?</legend>
+        <p class="step__sub">Pense em como a dor costuma estar nos dias ruins.</p>
+        <div class="scale">
+          <output class="scale__num" id="scaleNum" for="scaleRange">6</output>
+          <p class="scale__word" id="scaleWord">Atrapalha o dia</p>
+          <input class="range range--scale" id="scaleRange" name="intensidade" type="range" min="0" max="10" step="1" value="6" aria-label="Intensidade da dor de 0 a 10">
+          <div class="scale__ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span></div>
+        </div>
+      </fieldset>
+
+      <!-- 3 -->
+      <fieldset class="step" data-step="3">
+        <legend class="step__q">Há quanto tempo essa dor acompanha você?</legend>
+        <p class="step__sub">Isso ajuda a equipe a indicar o primeiro passo certo.</p>
+        <div class="time">
+          <label class="tpill"><input type="radio" name="tempo" value="Estou em crise agora"><span><b>Estou em crise agora</b><small>Preciso de atendimento rápido</small></span></label>
+          <label class="tpill"><input type="radio" name="tempo" value="Há algumas semanas"><span><b>Há algumas semanas</b><small>Começou há pouco tempo</small></span></label>
+          <label class="tpill"><input type="radio" name="tempo" value="Há alguns meses"><span><b>Há alguns meses</b><small>Vai e volta, mas não passa</small></span></label>
+          <label class="tpill"><input type="radio" name="tempo" value="Há mais de um ano"><span><b>Há mais de um ano</b><small>Já faz parte da rotina</small></span></label>
+        </div>
+      </fieldset>
+
+      <!-- 4 -->
+      <fieldset class="step" data-step="4">
+        <legend class="step__q">Qual unidade fica melhor para você?</legend>
+        <p class="step__sub">Você pode mudar depois, se precisar.</p>
+        <div class="places">
+          <label class="place"><input type="radio" name="unidade" value="Asa Norte"><span><b>Asa Norte</b><small>Edifício das Clínicas, SMHN</small></span></label>
+          <label class="place"><input type="radio" name="unidade" value="Sudoeste"><span><b>Sudoeste</b><small>Edifício Clínico Sudoeste</small></span></label>
+          <label class="place"><input type="radio" name="unidade" value="Águas Claras"><span><b>Águas Claras</b><small>Shopping Felicittá</small></span></label>
+          <label class="place"><input type="radio" name="unidade" value="A mais próxima disponível"><span><b>Tanto faz</b><small>O primeiro horário livre</small></span></label>
+        </div>
+      </fieldset>
+
+      <!-- 5 -->
+      <fieldset class="step" data-step="5">
+        <legend class="step__q">Como podemos chamar você?</legend>
+        <p class="step__sub">Seus dados vão só para a equipe da clínica, pelo WhatsApp.</p>
+        <div class="fields">
+          <label class="field"><span>Seu nome</span><input type="text" name="nome" id="fNome" autocomplete="name" placeholder="Nome e sobrenome" required></label>
+          <label class="field"><span>Seu WhatsApp</span><input type="tel" name="whats" id="fWhats" autocomplete="tel" inputmode="numeric" placeholder="(61) 90000-0000" required></label>
+        </div>
+        <p class="step__err" id="formErr" role="alert"></p>
+      </fieldset>
+
+      <!-- Sucesso -->
+      <div class="done" id="done" hidden>
+        <svg class="done__check" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="52"/>
+          <path d="M36 62l16 16 32-34"/>
+        </svg>
+        <h3 class="done__title" id="doneTitle">Tudo certo!</h3>
+        <p class="done__text">Abrimos o WhatsApp com o seu resumo pronto. É só tocar em enviar para a equipe da Modula Dor responder.</p>
+        <div class="done__actions">
+          <a class="btn btn--signal btn--lg" id="doneWhats" href="#" target="_blank" rel="noopener">Abrir o WhatsApp de novo</a>
+          <button type="button" class="btn btn--ghost-ink btn--lg" id="doneRedo">Refazer o formulário</button>
+        </div>
+      </div>
+
+      <div class="steps__nav" id="stepsNav">
+        <button type="button" class="btn btn--ghost-ink" id="btnBack">Voltar</button>
+        <button type="button" class="btn btn--ink" id="btnNext">Continuar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
