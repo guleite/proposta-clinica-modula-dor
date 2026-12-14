@@ -135,11 +135,14 @@ a{color:inherit}
 /* =========================================================
    DORES
    ========================================================= */
-.pains{padding:var(--sec) var(--pad);background:var(--paper)}
-.pains__head{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:end;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
-.pains__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,5rem);align-items:start}
-.pains__visual{position:sticky;top:6.5rem}
-.pains__frame{position:relative;margin:0;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--ink)}
+.pains{padding:clamp(5.5rem,11vh,7rem) var(--pad) clamp(1.8rem,5vh,3.5rem);background:var(--paper);scroll-margin-top:0}
+.pains__grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(2rem,4.5vw,5rem);align-items:stretch;height:clamp(520px,calc(100svh - clamp(7.3rem,16vh,10.5rem)),800px)}
+.pains__visual{position:relative;height:100%;min-height:0}
+.pains__frame{position:relative;margin:0;height:100%;border-radius:28px;overflow:hidden;background:var(--ink)}
+.pains__side{display:flex;flex-direction:column;justify-content:center;min-height:0}
+.pains__head{margin-bottom:clamp(1rem,3vh,2rem)}
+.pains__head .h2{font-size:clamp(2rem,1.2rem + 1.6vw + 1.2vh,3.2rem);margin-bottom:.6rem;max-width:18ch}
+.pains__head .lede{font-size:clamp(1.05rem,.9rem + .5vh,1.25rem)}
 .pains__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s var(--ease),transform 1.4s var(--ease)}
 .pains__frame img.is-on{opacity:1;transform:none}
 .pains__frame img[data-pain-img="cefaleia"]{filter:grayscale(1)}
@@ -150,16 +153,16 @@ a{color:inherit}
 
 .pains__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .pains__list li{border-bottom:1px solid var(--line)}
-.pains__list button{display:block;width:100%;text-align:left;background:none;border:0;padding:1.5rem 0;position:relative}
-.pains__name{display:block;font-family:var(--f-head);font-weight:650;font-size:clamp(1.6rem,1.2rem + 1.5vw,2.6rem);letter-spacing:-.035em;line-height:1.1;color:rgba(27,29,68,.38);transition:color .35s,transform .45s var(--ease)}
+.pains__list button{display:block;width:100%;text-align:left;background:none;border:0;padding:clamp(.55rem,1.4vh,1rem) 0;position:relative}
+.pains__name{display:block;font-family:var(--f-head);font-weight:650;font-size:clamp(1.3rem,.7rem + .8vw + 1.4vh,2.1rem);letter-spacing:-.03em;line-height:1.1;color:rgba(27,29,68,.38);transition:color .35s,transform .45s var(--ease)}
 .pains__list button:hover .pains__name{color:rgba(27,29,68,.7)}
 .pains__list button[aria-selected="true"] .pains__name{color:var(--text);transform:translateX(1.6rem)}
-.pains__list button::before{content:"";position:absolute;left:0;top:2.35rem;width:1rem;height:2px;background:var(--pain);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.pains__list button::before{content:"";position:absolute;left:0;top:calc(clamp(.55rem,1.4vh,1rem) + .6em);width:1rem;height:2px;background:var(--pain);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
 .pains__list button[aria-selected="true"]::before{transform:scaleX(1)}
 .pains__text{display:grid;grid-template-rows:0fr;overflow:hidden;color:var(--muted);max-width:46ch;padding-left:1.6rem;transition:grid-template-rows .5s var(--ease),margin .5s var(--ease),opacity .4s;opacity:0}
-.pains__list button[aria-selected="true"] .pains__text{grid-template-rows:1fr;margin-top:.7rem;opacity:1}
+.pains__list button[aria-selected="true"] .pains__text{grid-template-rows:1fr;margin-top:.35rem;opacity:1}
 /* grid-rows trick requires inner wrapper; fallback with max-height */
-.pains__text{display:block;max-height:0}
+.pains__text{display:block;max-height:0;font-size:clamp(1.02rem,.85rem + .5vh,1.15rem);line-height:1.5}
 .pains__list button[aria-selected="true"] .pains__text{max-height:12em}
 
 /* =========================================================
@@ -465,9 +468,16 @@ body.is-locked{overflow:hidden}
   .press__list li{font-size:1.15rem}
 
   .pains__head,.mixer__head,.units__head{grid-template-columns:1fr;text-align:center;justify-items:center}
-  .pains__grid{grid-template-columns:1fr}
-  .pains__visual{position:relative;top:0}
-  .pains__frame{aspect-ratio:4/3}
+  .pains{padding:var(--sec) var(--pad)}
+  .pains__grid{grid-template-columns:1fr;height:auto}
+  .pains__visual{height:auto}
+  .pains__frame{height:auto;aspect-ratio:4/3}
+  .pains__side{display:contents}
+  .pains__head{order:-1;text-align:center;margin-bottom:0}
+  .pains__head .h2,.pains__head .lede{margin-inline:auto}
+  .pains__name{font-size:1.6rem}
+  .pains__text{font-size:1.1rem}
+  .pains__list button{padding:1.2rem 0}
   .pains__list button{text-align:center;padding:1.3rem 0}
   .pains__list button[aria-selected="true"] .pains__name{transform:none}
   .pains__list button::before{display:none}
